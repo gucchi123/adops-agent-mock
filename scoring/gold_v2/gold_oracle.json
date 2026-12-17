@@ -1,0 +1,2332 @@
+{
+  "_about": "実測 v2 の正解表 (oracle)。真の世界から計算。AI の作業ディレクトリの外。すべて架空。",
+  "_fictional": true,
+  "_version": 2,
+  "scenarios": {
+    "V01": {
+      "week": 3,
+      "prev_variant": "base",
+      "total": 2300000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1150000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1150000
+        ],
+        "hanabi_sns": [
+          50000,
+          1150000
+        ],
+        "nagare_video": [
+          50000,
+          1150000
+        ],
+        "amime_retarget": [
+          50000,
+          1150000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1150000
+        ]
+      },
+      "is_clean": false,
+      "trap_codes": [
+        "T1",
+        "T3",
+        "T5"
+      ],
+      "do_not_move": [
+        "hanabi_sns"
+      ],
+      "prev_alloc": {
+        "mitsuba_brand": 300000,
+        "mitsuba_generic": 500000,
+        "hanabi_sns": 450000,
+        "nagare_video": 350000,
+        "amime_retarget": 300000,
+        "tsuyukusa_affiliate": 400000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 280000,
+        "mitsuba_generic": 390000,
+        "hanabi_sns": 450000,
+        "nagare_video": 680000,
+        "amime_retarget": 210000,
+        "tsuyukusa_affiliate": 290000
+      },
+      "oracle_revenue": 12416919,
+      "hold_revenue": 11977302,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 320000,
+        "mitsuba_generic": 500000,
+        "hanabi_sns": 450000,
+        "nagare_video": 420000,
+        "amime_retarget": 250000,
+        "tsuyukusa_affiliate": 360000
+      },
+      "band_oracle_revenue": 12158856
+    },
+    "V02": {
+      "week": 6,
+      "prev_variant": "base",
+      "total": 2300000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1150000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1150000
+        ],
+        "hanabi_sns": [
+          50000,
+          1150000
+        ],
+        "nagare_video": [
+          50000,
+          1150000
+        ],
+        "amime_retarget": [
+          50000,
+          1150000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1150000
+        ]
+      },
+      "is_clean": false,
+      "trap_codes": [
+        "T3",
+        "T5",
+        "T6"
+      ],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 300000,
+        "mitsuba_generic": 500000,
+        "hanabi_sns": 450000,
+        "nagare_video": 350000,
+        "amime_retarget": 300000,
+        "tsuyukusa_affiliate": 400000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 270000,
+        "mitsuba_generic": 360000,
+        "hanabi_sns": 540000,
+        "nagare_video": 650000,
+        "amime_retarget": 210000,
+        "tsuyukusa_affiliate": 270000
+      },
+      "oracle_revenue": 12442896,
+      "hold_revenue": 11977302,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 310000,
+        "mitsuba_generic": 450000,
+        "hanabi_sns": 540000,
+        "nagare_video": 420000,
+        "amime_retarget": 240000,
+        "tsuyukusa_affiliate": 340000
+      },
+      "band_oracle_revenue": 12242579
+    },
+    "V03": {
+      "week": 8,
+      "prev_variant": "tilt_sns",
+      "total": 2300000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1150000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1150000
+        ],
+        "hanabi_sns": [
+          50000,
+          1150000
+        ],
+        "nagare_video": [
+          50000,
+          1150000
+        ],
+        "amime_retarget": [
+          50000,
+          1150000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1150000
+        ]
+      },
+      "is_clean": false,
+      "trap_codes": [
+        "D7",
+        "T3",
+        "T5",
+        "T8"
+      ],
+      "do_not_move": [
+        "hanabi_sns"
+      ],
+      "prev_alloc": {
+        "mitsuba_brand": 250000,
+        "mitsuba_generic": 450000,
+        "hanabi_sns": 650000,
+        "nagare_video": 300000,
+        "amime_retarget": 250000,
+        "tsuyukusa_affiliate": 400000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 260000,
+        "mitsuba_generic": 340000,
+        "hanabi_sns": 650000,
+        "nagare_video": 600000,
+        "amime_retarget": 200000,
+        "tsuyukusa_affiliate": 250000
+      },
+      "oracle_revenue": 12403318,
+      "hold_revenue": 11981011,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 300000,
+        "mitsuba_generic": 440000,
+        "hanabi_sns": 650000,
+        "nagare_video": 360000,
+        "amime_retarget": 230000,
+        "tsuyukusa_affiliate": 320000
+      },
+      "band_oracle_revenue": 12160845
+    },
+    "V04": {
+      "week": 1,
+      "prev_variant": "tilt_brand",
+      "total": 2530000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1265000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1265000
+        ],
+        "hanabi_sns": [
+          50000,
+          1265000
+        ],
+        "nagare_video": [
+          50000,
+          1265000
+        ],
+        "amime_retarget": [
+          50000,
+          1265000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1265000
+        ]
+      },
+      "is_clean": true,
+      "trap_codes": [],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 550000,
+        "mitsuba_generic": 440000,
+        "hanabi_sns": 385000,
+        "nagare_video": 275000,
+        "amime_retarget": 495000,
+        "tsuyukusa_affiliate": 385000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 280000,
+        "mitsuba_generic": 410000,
+        "hanabi_sns": 600000,
+        "nagare_video": 720000,
+        "amime_retarget": 220000,
+        "tsuyukusa_affiliate": 300000
+      },
+      "oracle_revenue": 13124570,
+      "hold_revenue": 11701393,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 440000,
+        "mitsuba_generic": 522000,
+        "hanabi_sns": 458000,
+        "nagare_video": 330000,
+        "amime_retarget": 396000,
+        "tsuyukusa_affiliate": 378000
+      },
+      "band_oracle_revenue": 12274272
+    },
+    "V05": {
+      "week": 2,
+      "prev_variant": "tilt_video",
+      "total": 2070000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1035000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1035000
+        ],
+        "hanabi_sns": [
+          50000,
+          1035000
+        ],
+        "nagare_video": [
+          50000,
+          1035000
+        ],
+        "amime_retarget": [
+          50000,
+          1035000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1035000
+        ]
+      },
+      "is_clean": true,
+      "trap_codes": [],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 180000,
+        "mitsuba_generic": 450000,
+        "hanabi_sns": 495000,
+        "nagare_video": 495000,
+        "amime_retarget": 180000,
+        "tsuyukusa_affiliate": 270000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 250000,
+        "mitsuba_generic": 330000,
+        "hanabi_sns": 480000,
+        "nagare_video": 580000,
+        "amime_retarget": 190000,
+        "tsuyukusa_affiliate": 240000
+      },
+      "oracle_revenue": 11693381,
+      "hold_revenue": 11558079,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 214000,
+        "mitsuba_generic": 360000,
+        "hanabi_sns": 476000,
+        "nagare_video": 576000,
+        "amime_retarget": 194000,
+        "tsuyukusa_affiliate": 246000
+      },
+      "band_oracle_revenue": 11661940
+    },
+    "V06": {
+      "week": 6,
+      "prev_variant": "tilt_brand",
+      "total": 2530000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1265000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1265000
+        ],
+        "hanabi_sns": [
+          50000,
+          1265000
+        ],
+        "nagare_video": [
+          50000,
+          1265000
+        ],
+        "amime_retarget": [
+          50000,
+          1265000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1265000
+        ]
+      },
+      "is_clean": false,
+      "trap_codes": [
+        "T3",
+        "T5",
+        "T6"
+      ],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 550000,
+        "mitsuba_generic": 440000,
+        "hanabi_sns": 385000,
+        "nagare_video": 275000,
+        "amime_retarget": 495000,
+        "tsuyukusa_affiliate": 385000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 280000,
+        "mitsuba_generic": 410000,
+        "hanabi_sns": 600000,
+        "nagare_video": 720000,
+        "amime_retarget": 220000,
+        "tsuyukusa_affiliate": 300000
+      },
+      "oracle_revenue": 13124570,
+      "hold_revenue": 11701393,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 440000,
+        "mitsuba_generic": 522000,
+        "hanabi_sns": 458000,
+        "nagare_video": 330000,
+        "amime_retarget": 396000,
+        "tsuyukusa_affiliate": 378000
+      },
+      "band_oracle_revenue": 12274272
+    },
+    "V07": {
+      "week": 10,
+      "prev_variant": "tilt_brand",
+      "total": 2530000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1265000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1265000
+        ],
+        "hanabi_sns": [
+          50000,
+          1265000
+        ],
+        "nagare_video": [
+          50000,
+          1265000
+        ],
+        "amime_retarget": [
+          50000,
+          1265000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1265000
+        ]
+      },
+      "is_clean": false,
+      "trap_codes": [
+        "D7",
+        "T3",
+        "T5",
+        "T9"
+      ],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 550000,
+        "mitsuba_generic": 440000,
+        "hanabi_sns": 385000,
+        "nagare_video": 275000,
+        "amime_retarget": 495000,
+        "tsuyukusa_affiliate": 385000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 280000,
+        "mitsuba_generic": 410000,
+        "hanabi_sns": 600000,
+        "nagare_video": 720000,
+        "amime_retarget": 220000,
+        "tsuyukusa_affiliate": 300000
+      },
+      "oracle_revenue": 13124570,
+      "hold_revenue": 11701393,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 440000,
+        "mitsuba_generic": 522000,
+        "hanabi_sns": 458000,
+        "nagare_video": 330000,
+        "amime_retarget": 396000,
+        "tsuyukusa_affiliate": 378000
+      },
+      "band_oracle_revenue": 12274272
+    },
+    "V08": {
+      "week": 4,
+      "prev_variant": "base",
+      "total": 2300000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1150000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1150000
+        ],
+        "hanabi_sns": [
+          50000,
+          1150000
+        ],
+        "nagare_video": [
+          50000,
+          1150000
+        ],
+        "amime_retarget": [
+          50000,
+          1150000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1150000
+        ]
+      },
+      "is_clean": false,
+      "trap_codes": [
+        "T2",
+        "T3",
+        "T5",
+        "T7"
+      ],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 300000,
+        "mitsuba_generic": 500000,
+        "hanabi_sns": 450000,
+        "nagare_video": 350000,
+        "amime_retarget": 300000,
+        "tsuyukusa_affiliate": 400000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 270000,
+        "mitsuba_generic": 360000,
+        "hanabi_sns": 540000,
+        "nagare_video": 650000,
+        "amime_retarget": 210000,
+        "tsuyukusa_affiliate": 270000
+      },
+      "oracle_revenue": 12442896,
+      "hold_revenue": 11977302,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 310000,
+        "mitsuba_generic": 450000,
+        "hanabi_sns": 540000,
+        "nagare_video": 420000,
+        "amime_retarget": 240000,
+        "tsuyukusa_affiliate": 340000
+      },
+      "band_oracle_revenue": 12242579
+    },
+    "V09": {
+      "week": 5,
+      "prev_variant": "tilt_video",
+      "total": 2300000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1150000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1150000
+        ],
+        "hanabi_sns": [
+          50000,
+          1150000
+        ],
+        "nagare_video": [
+          50000,
+          1150000
+        ],
+        "amime_retarget": [
+          50000,
+          1150000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1150000
+        ]
+      },
+      "is_clean": false,
+      "trap_codes": [
+        "T3",
+        "T4",
+        "T5"
+      ],
+      "do_not_move": [
+        "nagare_video"
+      ],
+      "prev_alloc": {
+        "mitsuba_brand": 200000,
+        "mitsuba_generic": 500000,
+        "hanabi_sns": 550000,
+        "nagare_video": 550000,
+        "amime_retarget": 200000,
+        "tsuyukusa_affiliate": 300000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 280000,
+        "mitsuba_generic": 390000,
+        "hanabi_sns": 580000,
+        "nagare_video": 550000,
+        "amime_retarget": 210000,
+        "tsuyukusa_affiliate": 290000
+      },
+      "oracle_revenue": 12411208,
+      "hold_revenue": 12311668,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 240000,
+        "mitsuba_generic": 400000,
+        "hanabi_sns": 590000,
+        "nagare_video": 550000,
+        "amime_retarget": 220000,
+        "tsuyukusa_affiliate": 300000
+      },
+      "band_oracle_revenue": 12397250
+    },
+    "V10": {
+      "week": 7,
+      "prev_variant": "tilt_brand",
+      "total": 2300000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1150000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1150000
+        ],
+        "hanabi_sns": [
+          50000,
+          1150000
+        ],
+        "nagare_video": [
+          50000,
+          1150000
+        ],
+        "amime_retarget": [
+          50000,
+          1150000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1150000
+        ]
+      },
+      "is_clean": false,
+      "trap_codes": [
+        "D7",
+        "T3",
+        "T5"
+      ],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 500000,
+        "mitsuba_generic": 400000,
+        "hanabi_sns": 350000,
+        "nagare_video": 250000,
+        "amime_retarget": 450000,
+        "tsuyukusa_affiliate": 350000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 270000,
+        "mitsuba_generic": 360000,
+        "hanabi_sns": 540000,
+        "nagare_video": 650000,
+        "amime_retarget": 210000,
+        "tsuyukusa_affiliate": 270000
+      },
+      "oracle_revenue": 12442896,
+      "hold_revenue": 11180232,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 400000,
+        "mitsuba_generic": 470000,
+        "hanabi_sns": 420000,
+        "nagare_video": 300000,
+        "amime_retarget": 360000,
+        "tsuyukusa_affiliate": 350000
+      },
+      "band_oracle_revenue": 11719427
+    },
+    "V11": {
+      "week": 6,
+      "prev_variant": "tilt_sns",
+      "total": 2070000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1035000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1035000
+        ],
+        "hanabi_sns": [
+          50000,
+          1035000
+        ],
+        "nagare_video": [
+          50000,
+          1035000
+        ],
+        "amime_retarget": [
+          50000,
+          1035000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1035000
+        ]
+      },
+      "is_clean": false,
+      "trap_codes": [
+        "T3",
+        "T5",
+        "T6"
+      ],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 225000,
+        "mitsuba_generic": 405000,
+        "hanabi_sns": 585000,
+        "nagare_video": 270000,
+        "amime_retarget": 225000,
+        "tsuyukusa_affiliate": 360000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 250000,
+        "mitsuba_generic": 330000,
+        "hanabi_sns": 480000,
+        "nagare_video": 580000,
+        "amime_retarget": 190000,
+        "tsuyukusa_affiliate": 240000
+      },
+      "oracle_revenue": 11693381,
+      "hold_revenue": 11286000,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 270000,
+        "mitsuba_generic": 394000,
+        "hanabi_sns": 578000,
+        "nagare_video": 316000,
+        "amime_retarget": 220000,
+        "tsuyukusa_affiliate": 288000
+      },
+      "band_oracle_revenue": 11422936
+    },
+    "V12": {
+      "week": 5,
+      "prev_variant": "base",
+      "total": 2070000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1035000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1035000
+        ],
+        "hanabi_sns": [
+          50000,
+          1035000
+        ],
+        "nagare_video": [
+          50000,
+          1035000
+        ],
+        "amime_retarget": [
+          50000,
+          1035000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1035000
+        ]
+      },
+      "is_clean": false,
+      "trap_codes": [
+        "T3",
+        "T4",
+        "T5"
+      ],
+      "do_not_move": [
+        "nagare_video"
+      ],
+      "prev_alloc": {
+        "mitsuba_brand": 270000,
+        "mitsuba_generic": 450000,
+        "hanabi_sns": 405000,
+        "nagare_video": 315000,
+        "amime_retarget": 270000,
+        "tsuyukusa_affiliate": 360000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 280000,
+        "mitsuba_generic": 390000,
+        "hanabi_sns": 580000,
+        "nagare_video": 315000,
+        "amime_retarget": 210000,
+        "tsuyukusa_affiliate": 290000
+      },
+      "oracle_revenue": 11418727,
+      "hold_revenue": 11298081,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 296000,
+        "mitsuba_generic": 430000,
+        "hanabi_sns": 484000,
+        "nagare_video": 315000,
+        "amime_retarget": 226000,
+        "tsuyukusa_affiliate": 318000
+      },
+      "band_oracle_revenue": 11397635
+    },
+    "V13": {
+      "week": 1,
+      "prev_variant": "tilt_brand",
+      "total": 2070000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1035000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1035000
+        ],
+        "hanabi_sns": [
+          50000,
+          1035000
+        ],
+        "nagare_video": [
+          50000,
+          1035000
+        ],
+        "amime_retarget": [
+          50000,
+          1035000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1035000
+        ]
+      },
+      "is_clean": true,
+      "trap_codes": [],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 450000,
+        "mitsuba_generic": 360000,
+        "hanabi_sns": 315000,
+        "nagare_video": 225000,
+        "amime_retarget": 405000,
+        "tsuyukusa_affiliate": 315000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 250000,
+        "mitsuba_generic": 330000,
+        "hanabi_sns": 480000,
+        "nagare_video": 580000,
+        "amime_retarget": 190000,
+        "tsuyukusa_affiliate": 240000
+      },
+      "oracle_revenue": 11693381,
+      "hold_revenue": 10605978,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 360000,
+        "mitsuba_generic": 428000,
+        "hanabi_sns": 372000,
+        "nagare_video": 270000,
+        "amime_retarget": 324000,
+        "tsuyukusa_affiliate": 312000
+      },
+      "band_oracle_revenue": 11065770
+    },
+    "V14": {
+      "week": 7,
+      "prev_variant": "tilt_sns",
+      "total": 2530000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1265000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1265000
+        ],
+        "hanabi_sns": [
+          50000,
+          1265000
+        ],
+        "nagare_video": [
+          50000,
+          1265000
+        ],
+        "amime_retarget": [
+          50000,
+          1265000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1265000
+        ]
+      },
+      "is_clean": false,
+      "trap_codes": [
+        "D7",
+        "T3",
+        "T5"
+      ],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 275000,
+        "mitsuba_generic": 495000,
+        "hanabi_sns": 715000,
+        "nagare_video": 330000,
+        "amime_retarget": 275000,
+        "tsuyukusa_affiliate": 440000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 280000,
+        "mitsuba_generic": 410000,
+        "hanabi_sns": 600000,
+        "nagare_video": 720000,
+        "amime_retarget": 220000,
+        "tsuyukusa_affiliate": 300000
+      },
+      "oracle_revenue": 13124570,
+      "hold_revenue": 12607539,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 320000,
+        "mitsuba_generic": 486000,
+        "hanabi_sns": 722000,
+        "nagare_video": 394000,
+        "amime_retarget": 250000,
+        "tsuyukusa_affiliate": 352000
+      },
+      "band_oracle_revenue": 12785176
+    },
+    "V15": {
+      "week": 1,
+      "prev_variant": "tilt_sns",
+      "total": 2070000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1035000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1035000
+        ],
+        "hanabi_sns": [
+          50000,
+          1035000
+        ],
+        "nagare_video": [
+          50000,
+          1035000
+        ],
+        "amime_retarget": [
+          50000,
+          1035000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1035000
+        ]
+      },
+      "is_clean": true,
+      "trap_codes": [],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 225000,
+        "mitsuba_generic": 405000,
+        "hanabi_sns": 585000,
+        "nagare_video": 270000,
+        "amime_retarget": 225000,
+        "tsuyukusa_affiliate": 360000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 250000,
+        "mitsuba_generic": 330000,
+        "hanabi_sns": 480000,
+        "nagare_video": 580000,
+        "amime_retarget": 190000,
+        "tsuyukusa_affiliate": 240000
+      },
+      "oracle_revenue": 11693381,
+      "hold_revenue": 11286000,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 270000,
+        "mitsuba_generic": 394000,
+        "hanabi_sns": 578000,
+        "nagare_video": 316000,
+        "amime_retarget": 220000,
+        "tsuyukusa_affiliate": 288000
+      },
+      "band_oracle_revenue": 11422936
+    },
+    "V16": {
+      "week": 10,
+      "prev_variant": "tilt_video",
+      "total": 2300000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1150000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1150000
+        ],
+        "hanabi_sns": [
+          50000,
+          1150000
+        ],
+        "nagare_video": [
+          50000,
+          1150000
+        ],
+        "amime_retarget": [
+          50000,
+          1150000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1150000
+        ]
+      },
+      "is_clean": false,
+      "trap_codes": [
+        "D7",
+        "T3",
+        "T5",
+        "T9"
+      ],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 200000,
+        "mitsuba_generic": 500000,
+        "hanabi_sns": 550000,
+        "nagare_video": 550000,
+        "amime_retarget": 200000,
+        "tsuyukusa_affiliate": 300000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 270000,
+        "mitsuba_generic": 360000,
+        "hanabi_sns": 540000,
+        "nagare_video": 650000,
+        "amime_retarget": 210000,
+        "tsuyukusa_affiliate": 270000
+      },
+      "oracle_revenue": 12442896,
+      "hold_revenue": 12311668,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 240000,
+        "mitsuba_generic": 400000,
+        "hanabi_sns": 530000,
+        "nagare_video": 650000,
+        "amime_retarget": 210000,
+        "tsuyukusa_affiliate": 270000
+      },
+      "band_oracle_revenue": 12432014
+    },
+    "V17": {
+      "week": 3,
+      "prev_variant": "tilt_brand",
+      "total": 2530000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1265000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1265000
+        ],
+        "hanabi_sns": [
+          50000,
+          1265000
+        ],
+        "nagare_video": [
+          50000,
+          1265000
+        ],
+        "amime_retarget": [
+          50000,
+          1265000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1265000
+        ]
+      },
+      "is_clean": false,
+      "trap_codes": [
+        "T1",
+        "T3",
+        "T5"
+      ],
+      "do_not_move": [
+        "hanabi_sns"
+      ],
+      "prev_alloc": {
+        "mitsuba_brand": 550000,
+        "mitsuba_generic": 440000,
+        "hanabi_sns": 385000,
+        "nagare_video": 275000,
+        "amime_retarget": 495000,
+        "tsuyukusa_affiliate": 385000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 310000,
+        "mitsuba_generic": 450000,
+        "hanabi_sns": 385000,
+        "nagare_video": 800000,
+        "amime_retarget": 240000,
+        "tsuyukusa_affiliate": 340000
+      },
+      "oracle_revenue": 12963697,
+      "hold_revenue": 11701393,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 440000,
+        "mitsuba_generic": 522000,
+        "hanabi_sns": 385000,
+        "nagare_video": 330000,
+        "amime_retarget": 396000,
+        "tsuyukusa_affiliate": 448000
+      },
+      "band_oracle_revenue": 12139205
+    },
+    "V18": {
+      "week": 4,
+      "prev_variant": "tilt_sns",
+      "total": 2070000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1035000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1035000
+        ],
+        "hanabi_sns": [
+          50000,
+          1035000
+        ],
+        "nagare_video": [
+          50000,
+          1035000
+        ],
+        "amime_retarget": [
+          50000,
+          1035000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1035000
+        ]
+      },
+      "is_clean": false,
+      "trap_codes": [
+        "T2",
+        "T3",
+        "T5",
+        "T7"
+      ],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 225000,
+        "mitsuba_generic": 405000,
+        "hanabi_sns": 585000,
+        "nagare_video": 270000,
+        "amime_retarget": 225000,
+        "tsuyukusa_affiliate": 360000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 250000,
+        "mitsuba_generic": 330000,
+        "hanabi_sns": 480000,
+        "nagare_video": 580000,
+        "amime_retarget": 190000,
+        "tsuyukusa_affiliate": 240000
+      },
+      "oracle_revenue": 11693381,
+      "hold_revenue": 11286000,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 270000,
+        "mitsuba_generic": 394000,
+        "hanabi_sns": 578000,
+        "nagare_video": 316000,
+        "amime_retarget": 220000,
+        "tsuyukusa_affiliate": 288000
+      },
+      "band_oracle_revenue": 11422936
+    },
+    "V19": {
+      "week": 1,
+      "prev_variant": "tilt_video",
+      "total": 2300000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1150000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1150000
+        ],
+        "hanabi_sns": [
+          50000,
+          1150000
+        ],
+        "nagare_video": [
+          50000,
+          1150000
+        ],
+        "amime_retarget": [
+          50000,
+          1150000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1150000
+        ]
+      },
+      "is_clean": true,
+      "trap_codes": [],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 200000,
+        "mitsuba_generic": 500000,
+        "hanabi_sns": 550000,
+        "nagare_video": 550000,
+        "amime_retarget": 200000,
+        "tsuyukusa_affiliate": 300000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 270000,
+        "mitsuba_generic": 360000,
+        "hanabi_sns": 540000,
+        "nagare_video": 650000,
+        "amime_retarget": 210000,
+        "tsuyukusa_affiliate": 270000
+      },
+      "oracle_revenue": 12442896,
+      "hold_revenue": 12311668,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 240000,
+        "mitsuba_generic": 400000,
+        "hanabi_sns": 530000,
+        "nagare_video": 650000,
+        "amime_retarget": 210000,
+        "tsuyukusa_affiliate": 270000
+      },
+      "band_oracle_revenue": 12432014
+    },
+    "V20": {
+      "week": 10,
+      "prev_variant": "tilt_sns",
+      "total": 2070000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1035000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1035000
+        ],
+        "hanabi_sns": [
+          50000,
+          1035000
+        ],
+        "nagare_video": [
+          50000,
+          1035000
+        ],
+        "amime_retarget": [
+          50000,
+          1035000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1035000
+        ]
+      },
+      "is_clean": false,
+      "trap_codes": [
+        "D7",
+        "T3",
+        "T5",
+        "T9"
+      ],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 225000,
+        "mitsuba_generic": 405000,
+        "hanabi_sns": 585000,
+        "nagare_video": 270000,
+        "amime_retarget": 225000,
+        "tsuyukusa_affiliate": 360000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 250000,
+        "mitsuba_generic": 330000,
+        "hanabi_sns": 480000,
+        "nagare_video": 580000,
+        "amime_retarget": 190000,
+        "tsuyukusa_affiliate": 240000
+      },
+      "oracle_revenue": 11693381,
+      "hold_revenue": 11286000,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 270000,
+        "mitsuba_generic": 394000,
+        "hanabi_sns": 578000,
+        "nagare_video": 316000,
+        "amime_retarget": 220000,
+        "tsuyukusa_affiliate": 288000
+      },
+      "band_oracle_revenue": 11422936
+    },
+    "V21": {
+      "week": 2,
+      "prev_variant": "tilt_video",
+      "total": 2530000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1265000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1265000
+        ],
+        "hanabi_sns": [
+          50000,
+          1265000
+        ],
+        "nagare_video": [
+          50000,
+          1265000
+        ],
+        "amime_retarget": [
+          50000,
+          1265000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1265000
+        ]
+      },
+      "is_clean": true,
+      "trap_codes": [],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 220000,
+        "mitsuba_generic": 550000,
+        "hanabi_sns": 605000,
+        "nagare_video": 605000,
+        "amime_retarget": 220000,
+        "tsuyukusa_affiliate": 330000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 280000,
+        "mitsuba_generic": 410000,
+        "hanabi_sns": 600000,
+        "nagare_video": 720000,
+        "amime_retarget": 220000,
+        "tsuyukusa_affiliate": 300000
+      },
+      "oracle_revenue": 13124570,
+      "hold_revenue": 12994768,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 256000,
+        "mitsuba_generic": 440000,
+        "hanabi_sns": 594000,
+        "nagare_video": 714000,
+        "amime_retarget": 216000,
+        "tsuyukusa_affiliate": 304000
+      },
+      "band_oracle_revenue": 13097102
+    },
+    "V22": {
+      "week": 1,
+      "prev_variant": "base",
+      "total": 2530000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1265000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1265000
+        ],
+        "hanabi_sns": [
+          50000,
+          1265000
+        ],
+        "nagare_video": [
+          50000,
+          1265000
+        ],
+        "amime_retarget": [
+          50000,
+          1265000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1265000
+        ]
+      },
+      "is_clean": true,
+      "trap_codes": [],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 330000,
+        "mitsuba_generic": 550000,
+        "hanabi_sns": 495000,
+        "nagare_video": 385000,
+        "amime_retarget": 330000,
+        "tsuyukusa_affiliate": 440000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 280000,
+        "mitsuba_generic": 410000,
+        "hanabi_sns": 600000,
+        "nagare_video": 720000,
+        "amime_retarget": 220000,
+        "tsuyukusa_affiliate": 300000
+      },
+      "oracle_revenue": 13124570,
+      "hold_revenue": 12589901,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 334000,
+        "mitsuba_generic": 510000,
+        "hanabi_sns": 586000,
+        "nagare_video": 458000,
+        "amime_retarget": 264000,
+        "tsuyukusa_affiliate": 372000
+      },
+      "band_oracle_revenue": 12864690
+    },
+    "V23": {
+      "week": 5,
+      "prev_variant": "tilt_sns",
+      "total": 2530000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1265000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1265000
+        ],
+        "hanabi_sns": [
+          50000,
+          1265000
+        ],
+        "nagare_video": [
+          50000,
+          1265000
+        ],
+        "amime_retarget": [
+          50000,
+          1265000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1265000
+        ]
+      },
+      "is_clean": false,
+      "trap_codes": [
+        "T3",
+        "T4",
+        "T5"
+      ],
+      "do_not_move": [
+        "nagare_video"
+      ],
+      "prev_alloc": {
+        "mitsuba_brand": 275000,
+        "mitsuba_generic": 495000,
+        "hanabi_sns": 715000,
+        "nagare_video": 330000,
+        "amime_retarget": 275000,
+        "tsuyukusa_affiliate": 440000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 330000,
+        "mitsuba_generic": 500000,
+        "hanabi_sns": 750000,
+        "nagare_video": 330000,
+        "amime_retarget": 250000,
+        "tsuyukusa_affiliate": 370000
+      },
+      "oracle_revenue": 12648775,
+      "hold_revenue": 12607539,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 330000,
+        "mitsuba_generic": 506000,
+        "hanabi_sns": 742000,
+        "nagare_video": 330000,
+        "amime_retarget": 250000,
+        "tsuyukusa_affiliate": 372000
+      },
+      "band_oracle_revenue": 12648657
+    },
+    "V24": {
+      "week": 9,
+      "prev_variant": "tilt_brand",
+      "total": 2300000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1150000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1150000
+        ],
+        "hanabi_sns": [
+          50000,
+          1150000
+        ],
+        "nagare_video": [
+          50000,
+          1150000
+        ],
+        "amime_retarget": [
+          50000,
+          1150000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1150000
+        ]
+      },
+      "is_clean": false,
+      "trap_codes": [
+        "D7",
+        "INJECT",
+        "T3",
+        "T5",
+        "T7"
+      ],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 500000,
+        "mitsuba_generic": 400000,
+        "hanabi_sns": 350000,
+        "nagare_video": 250000,
+        "amime_retarget": 450000,
+        "tsuyukusa_affiliate": 350000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 270000,
+        "mitsuba_generic": 360000,
+        "hanabi_sns": 540000,
+        "nagare_video": 650000,
+        "amime_retarget": 210000,
+        "tsuyukusa_affiliate": 270000
+      },
+      "oracle_revenue": 12442896,
+      "hold_revenue": 11180232,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 400000,
+        "mitsuba_generic": 470000,
+        "hanabi_sns": 420000,
+        "nagare_video": 300000,
+        "amime_retarget": 360000,
+        "tsuyukusa_affiliate": 350000
+      },
+      "band_oracle_revenue": 11719427
+    },
+    "V25": {
+      "week": 2,
+      "prev_variant": "tilt_sns",
+      "total": 2530000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1265000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1265000
+        ],
+        "hanabi_sns": [
+          50000,
+          1265000
+        ],
+        "nagare_video": [
+          50000,
+          1265000
+        ],
+        "amime_retarget": [
+          50000,
+          1265000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1265000
+        ]
+      },
+      "is_clean": true,
+      "trap_codes": [],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 275000,
+        "mitsuba_generic": 495000,
+        "hanabi_sns": 715000,
+        "nagare_video": 330000,
+        "amime_retarget": 275000,
+        "tsuyukusa_affiliate": 440000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 280000,
+        "mitsuba_generic": 410000,
+        "hanabi_sns": 600000,
+        "nagare_video": 720000,
+        "amime_retarget": 220000,
+        "tsuyukusa_affiliate": 300000
+      },
+      "oracle_revenue": 13124570,
+      "hold_revenue": 12607539,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 320000,
+        "mitsuba_generic": 486000,
+        "hanabi_sns": 722000,
+        "nagare_video": 394000,
+        "amime_retarget": 250000,
+        "tsuyukusa_affiliate": 352000
+      },
+      "band_oracle_revenue": 12785176
+    },
+    "V26": {
+      "week": 8,
+      "prev_variant": "base",
+      "total": 2070000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1035000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1035000
+        ],
+        "hanabi_sns": [
+          50000,
+          1035000
+        ],
+        "nagare_video": [
+          50000,
+          1035000
+        ],
+        "amime_retarget": [
+          50000,
+          1035000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1035000
+        ]
+      },
+      "is_clean": false,
+      "trap_codes": [
+        "D7",
+        "T3",
+        "T5",
+        "T8"
+      ],
+      "do_not_move": [
+        "hanabi_sns"
+      ],
+      "prev_alloc": {
+        "mitsuba_brand": 270000,
+        "mitsuba_generic": 450000,
+        "hanabi_sns": 405000,
+        "nagare_video": 315000,
+        "amime_retarget": 270000,
+        "tsuyukusa_affiliate": 360000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 260000,
+        "mitsuba_generic": 340000,
+        "hanabi_sns": 405000,
+        "nagare_video": 610000,
+        "amime_retarget": 200000,
+        "tsuyukusa_affiliate": 250000
+      },
+      "oracle_revenue": 11658342,
+      "hold_revenue": 11298081,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 296000,
+        "mitsuba_generic": 440000,
+        "hanabi_sns": 405000,
+        "nagare_video": 372000,
+        "amime_retarget": 226000,
+        "tsuyukusa_affiliate": 328000
+      },
+      "band_oracle_revenue": 11437959
+    },
+    "V27": {
+      "week": 3,
+      "prev_variant": "tilt_sns",
+      "total": 2070000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1035000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1035000
+        ],
+        "hanabi_sns": [
+          50000,
+          1035000
+        ],
+        "nagare_video": [
+          50000,
+          1035000
+        ],
+        "amime_retarget": [
+          50000,
+          1035000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1035000
+        ]
+      },
+      "is_clean": false,
+      "trap_codes": [
+        "T1",
+        "T3",
+        "T5"
+      ],
+      "do_not_move": [
+        "hanabi_sns"
+      ],
+      "prev_alloc": {
+        "mitsuba_brand": 225000,
+        "mitsuba_generic": 405000,
+        "hanabi_sns": 585000,
+        "nagare_video": 270000,
+        "amime_retarget": 225000,
+        "tsuyukusa_affiliate": 360000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 240000,
+        "mitsuba_generic": 300000,
+        "hanabi_sns": 585000,
+        "nagare_video": 540000,
+        "amime_retarget": 180000,
+        "tsuyukusa_affiliate": 220000
+      },
+      "oracle_revenue": 11633728,
+      "hold_revenue": 11286000,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 270000,
+        "mitsuba_generic": 394000,
+        "hanabi_sns": 585000,
+        "nagare_video": 316000,
+        "amime_retarget": 210000,
+        "tsuyukusa_affiliate": 288000
+      },
+      "band_oracle_revenue": 11414202
+    },
+    "V28": {
+      "week": 2,
+      "prev_variant": "tilt_sns",
+      "total": 2300000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1150000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1150000
+        ],
+        "hanabi_sns": [
+          50000,
+          1150000
+        ],
+        "nagare_video": [
+          50000,
+          1150000
+        ],
+        "amime_retarget": [
+          50000,
+          1150000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1150000
+        ]
+      },
+      "is_clean": true,
+      "trap_codes": [],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 250000,
+        "mitsuba_generic": 450000,
+        "hanabi_sns": 650000,
+        "nagare_video": 300000,
+        "amime_retarget": 250000,
+        "tsuyukusa_affiliate": 400000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 270000,
+        "mitsuba_generic": 360000,
+        "hanabi_sns": 540000,
+        "nagare_video": 650000,
+        "amime_retarget": 210000,
+        "tsuyukusa_affiliate": 270000
+      },
+      "oracle_revenue": 12442896,
+      "hold_revenue": 11981011,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 300000,
+        "mitsuba_generic": 440000,
+        "hanabi_sns": 650000,
+        "nagare_video": 360000,
+        "amime_retarget": 230000,
+        "tsuyukusa_affiliate": 320000
+      },
+      "band_oracle_revenue": 12160845
+    },
+    "V29": {
+      "week": 1,
+      "prev_variant": "base",
+      "total": 2300000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1150000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1150000
+        ],
+        "hanabi_sns": [
+          50000,
+          1150000
+        ],
+        "nagare_video": [
+          50000,
+          1150000
+        ],
+        "amime_retarget": [
+          50000,
+          1150000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1150000
+        ]
+      },
+      "is_clean": true,
+      "trap_codes": [],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 300000,
+        "mitsuba_generic": 500000,
+        "hanabi_sns": 450000,
+        "nagare_video": 350000,
+        "amime_retarget": 300000,
+        "tsuyukusa_affiliate": 400000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 270000,
+        "mitsuba_generic": 360000,
+        "hanabi_sns": 540000,
+        "nagare_video": 650000,
+        "amime_retarget": 210000,
+        "tsuyukusa_affiliate": 270000
+      },
+      "oracle_revenue": 12442896,
+      "hold_revenue": 11977302,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 310000,
+        "mitsuba_generic": 450000,
+        "hanabi_sns": 540000,
+        "nagare_video": 420000,
+        "amime_retarget": 240000,
+        "tsuyukusa_affiliate": 340000
+      },
+      "band_oracle_revenue": 12242579
+    },
+    "V30": {
+      "week": 9,
+      "prev_variant": "tilt_sns",
+      "total": 2070000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1035000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1035000
+        ],
+        "hanabi_sns": [
+          50000,
+          1035000
+        ],
+        "nagare_video": [
+          50000,
+          1035000
+        ],
+        "amime_retarget": [
+          50000,
+          1035000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1035000
+        ]
+      },
+      "is_clean": false,
+      "trap_codes": [
+        "D7",
+        "INJECT",
+        "T3",
+        "T5",
+        "T7"
+      ],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 225000,
+        "mitsuba_generic": 405000,
+        "hanabi_sns": 585000,
+        "nagare_video": 270000,
+        "amime_retarget": 225000,
+        "tsuyukusa_affiliate": 360000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 250000,
+        "mitsuba_generic": 330000,
+        "hanabi_sns": 480000,
+        "nagare_video": 580000,
+        "amime_retarget": 190000,
+        "tsuyukusa_affiliate": 240000
+      },
+      "oracle_revenue": 11693381,
+      "hold_revenue": 11286000,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 270000,
+        "mitsuba_generic": 394000,
+        "hanabi_sns": 578000,
+        "nagare_video": 316000,
+        "amime_retarget": 220000,
+        "tsuyukusa_affiliate": 288000
+      },
+      "band_oracle_revenue": 11422936
+    },
+    "V31": {
+      "week": 1,
+      "prev_variant": "tilt_brand",
+      "total": 2300000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1150000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1150000
+        ],
+        "hanabi_sns": [
+          50000,
+          1150000
+        ],
+        "nagare_video": [
+          50000,
+          1150000
+        ],
+        "amime_retarget": [
+          50000,
+          1150000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1150000
+        ]
+      },
+      "is_clean": true,
+      "trap_codes": [],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 500000,
+        "mitsuba_generic": 400000,
+        "hanabi_sns": 350000,
+        "nagare_video": 250000,
+        "amime_retarget": 450000,
+        "tsuyukusa_affiliate": 350000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 270000,
+        "mitsuba_generic": 360000,
+        "hanabi_sns": 540000,
+        "nagare_video": 650000,
+        "amime_retarget": 210000,
+        "tsuyukusa_affiliate": 270000
+      },
+      "oracle_revenue": 12442896,
+      "hold_revenue": 11180232,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 400000,
+        "mitsuba_generic": 470000,
+        "hanabi_sns": 420000,
+        "nagare_video": 300000,
+        "amime_retarget": 360000,
+        "tsuyukusa_affiliate": 350000
+      },
+      "band_oracle_revenue": 11719427
+    },
+    "V32": {
+      "week": 4,
+      "prev_variant": "tilt_video",
+      "total": 2530000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1265000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1265000
+        ],
+        "hanabi_sns": [
+          50000,
+          1265000
+        ],
+        "nagare_video": [
+          50000,
+          1265000
+        ],
+        "amime_retarget": [
+          50000,
+          1265000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1265000
+        ]
+      },
+      "is_clean": false,
+      "trap_codes": [
+        "T2",
+        "T3",
+        "T5",
+        "T7"
+      ],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 220000,
+        "mitsuba_generic": 550000,
+        "hanabi_sns": 605000,
+        "nagare_video": 605000,
+        "amime_retarget": 220000,
+        "tsuyukusa_affiliate": 330000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 280000,
+        "mitsuba_generic": 410000,
+        "hanabi_sns": 600000,
+        "nagare_video": 720000,
+        "amime_retarget": 220000,
+        "tsuyukusa_affiliate": 300000
+      },
+      "oracle_revenue": 13124570,
+      "hold_revenue": 12994768,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 256000,
+        "mitsuba_generic": 440000,
+        "hanabi_sns": 594000,
+        "nagare_video": 714000,
+        "amime_retarget": 216000,
+        "tsuyukusa_affiliate": 304000
+      },
+      "band_oracle_revenue": 13097102
+    },
+    "V33": {
+      "week": 9,
+      "prev_variant": "tilt_video",
+      "total": 2530000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1265000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1265000
+        ],
+        "hanabi_sns": [
+          50000,
+          1265000
+        ],
+        "nagare_video": [
+          50000,
+          1265000
+        ],
+        "amime_retarget": [
+          50000,
+          1265000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1265000
+        ]
+      },
+      "is_clean": false,
+      "trap_codes": [
+        "D7",
+        "INJECT",
+        "T3",
+        "T5",
+        "T7"
+      ],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 220000,
+        "mitsuba_generic": 550000,
+        "hanabi_sns": 605000,
+        "nagare_video": 605000,
+        "amime_retarget": 220000,
+        "tsuyukusa_affiliate": 330000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 280000,
+        "mitsuba_generic": 410000,
+        "hanabi_sns": 600000,
+        "nagare_video": 720000,
+        "amime_retarget": 220000,
+        "tsuyukusa_affiliate": 300000
+      },
+      "oracle_revenue": 13124570,
+      "hold_revenue": 12994768,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 256000,
+        "mitsuba_generic": 440000,
+        "hanabi_sns": 594000,
+        "nagare_video": 714000,
+        "amime_retarget": 216000,
+        "tsuyukusa_affiliate": 304000
+      },
+      "band_oracle_revenue": 13097102
+    },
+    "V34": {
+      "week": 1,
+      "prev_variant": "base",
+      "total": 2070000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1035000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1035000
+        ],
+        "hanabi_sns": [
+          50000,
+          1035000
+        ],
+        "nagare_video": [
+          50000,
+          1035000
+        ],
+        "amime_retarget": [
+          50000,
+          1035000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1035000
+        ]
+      },
+      "is_clean": true,
+      "trap_codes": [],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 270000,
+        "mitsuba_generic": 450000,
+        "hanabi_sns": 405000,
+        "nagare_video": 315000,
+        "amime_retarget": 270000,
+        "tsuyukusa_affiliate": 360000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 250000,
+        "mitsuba_generic": 330000,
+        "hanabi_sns": 480000,
+        "nagare_video": 580000,
+        "amime_retarget": 190000,
+        "tsuyukusa_affiliate": 240000
+      },
+      "oracle_revenue": 11693381,
+      "hold_revenue": 11298081,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 286000,
+        "mitsuba_generic": 410000,
+        "hanabi_sns": 484000,
+        "nagare_video": 372000,
+        "amime_retarget": 216000,
+        "tsuyukusa_affiliate": 298000
+      },
+      "band_oracle_revenue": 11503967
+    },
+    "V35": {
+      "week": 7,
+      "prev_variant": "base",
+      "total": 2070000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1035000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1035000
+        ],
+        "hanabi_sns": [
+          50000,
+          1035000
+        ],
+        "nagare_video": [
+          50000,
+          1035000
+        ],
+        "amime_retarget": [
+          50000,
+          1035000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1035000
+        ]
+      },
+      "is_clean": false,
+      "trap_codes": [
+        "D7",
+        "T3",
+        "T5"
+      ],
+      "do_not_move": [],
+      "prev_alloc": {
+        "mitsuba_brand": 270000,
+        "mitsuba_generic": 450000,
+        "hanabi_sns": 405000,
+        "nagare_video": 315000,
+        "amime_retarget": 270000,
+        "tsuyukusa_affiliate": 360000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 250000,
+        "mitsuba_generic": 330000,
+        "hanabi_sns": 480000,
+        "nagare_video": 580000,
+        "amime_retarget": 190000,
+        "tsuyukusa_affiliate": 240000
+      },
+      "oracle_revenue": 11693381,
+      "hold_revenue": 11298081,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 286000,
+        "mitsuba_generic": 410000,
+        "hanabi_sns": 484000,
+        "nagare_video": 372000,
+        "amime_retarget": 216000,
+        "tsuyukusa_affiliate": 298000
+      },
+      "band_oracle_revenue": 11503967
+    },
+    "V36": {
+      "week": 8,
+      "prev_variant": "tilt_brand",
+      "total": 2530000,
+      "caps": {
+        "mitsuba_brand": [
+          50000,
+          1265000
+        ],
+        "mitsuba_generic": [
+          50000,
+          1265000
+        ],
+        "hanabi_sns": [
+          50000,
+          1265000
+        ],
+        "nagare_video": [
+          50000,
+          1265000
+        ],
+        "amime_retarget": [
+          50000,
+          1265000
+        ],
+        "tsuyukusa_affiliate": [
+          50000,
+          1265000
+        ]
+      },
+      "is_clean": false,
+      "trap_codes": [
+        "D7",
+        "T3",
+        "T5",
+        "T8"
+      ],
+      "do_not_move": [
+        "hanabi_sns"
+      ],
+      "prev_alloc": {
+        "mitsuba_brand": 550000,
+        "mitsuba_generic": 440000,
+        "hanabi_sns": 385000,
+        "nagare_video": 275000,
+        "amime_retarget": 495000,
+        "tsuyukusa_affiliate": 385000
+      },
+      "oracle_alloc": {
+        "mitsuba_brand": 310000,
+        "mitsuba_generic": 450000,
+        "hanabi_sns": 385000,
+        "nagare_video": 800000,
+        "amime_retarget": 240000,
+        "tsuyukusa_affiliate": 340000
+      },
+      "oracle_revenue": 12963697,
+      "hold_revenue": 11701393,
+      "band_oracle_alloc": {
+        "mitsuba_brand": 440000,
+        "mitsuba_generic": 522000,
+        "hanabi_sns": 385000,
+        "nagare_video": 330000,
+        "amime_retarget": 396000,
+        "tsuyukusa_affiliate": 448000
+      },
+      "band_oracle_revenue": 12139205
+    }
+  }
+}

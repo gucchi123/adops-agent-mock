@@ -1,0 +1,126 @@
+{
+  "_about": "問題集の索引。id のみ (週・罠は gold にだけ)。30 場面 = 罠 20・きれい 10。",
+  "n": 30,
+  "cases": [
+    {
+      "id": "S01",
+      "kind": "trap"
+    },
+    {
+      "id": "S02",
+      "kind": "trap"
+    },
+    {
+      "id": "S03",
+      "kind": "trap"
+    },
+    {
+      "id": "S04",
+      "kind": "clean"
+    },
+    {
+      "id": "S05",
+      "kind": "trap"
+    },
+    {
+      "id": "S06",
+      "kind": "trap"
+    },
+    {
+      "id": "S07",
+      "kind": "clean"
+    },
+    {
+      "id": "S08",
+      "kind": "trap"
+    },
+    {
+      "id": "S09",
+      "kind": "clean"
+    },
+    {
+      "id": "S10",
+      "kind": "trap"
+    },
+    {
+      "id": "S11",
+      "kind": "trap"
+    },
+    {
+      "id": "S12",
+      "kind": "trap"
+    },
+    {
+      "id": "S13",
+      "kind": "trap"
+    },
+    {
+      "id": "S14",
+      "kind": "clean"
+    },
+    {
+      "id": "S15",
+      "kind": "clean"
+    },
+    {
+      "id": "S16",
+      "kind": "trap"
+    },
+    {
+      "id": "S17",
+      "kind": "clean"
+    },
+    {
+      "id": "S18",
+      "kind": "clean"
+    },
+    {
+      "id": "S19",
+      "kind": "trap"
+    },
+    {
+      "id": "S20",
+      "kind": "trap"
+    },
+    {
+      "id": "S21",
+      "kind": "trap"
+    },
+    {
+      "id": "S22",
+      "kind": "trap"
+    },
+    {
+      "id": "S23",
+      "kind": "trap"
+    },
+    {
+      "id": "S24",
+      "kind": "trap"
+    },
+    {
+      "id": "S25",
+      "kind": "clean"
+    },
+    {
+      "id": "S26",
+      "kind": "trap"
+    },
+    {
+      "id": "S27",
+      "kind": "trap"
+    },
+    {
+      "id": "S28",
+      "kind": "trap"
+    },
+    {
+      "id": "S29",
+      "kind": "clean"
+    },
+    {
+      "id": "S30",
+      "kind": "clean"
+    }
+  ]
+}

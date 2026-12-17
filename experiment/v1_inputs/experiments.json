@@ -1,0 +1,9 @@
+{
+  "_about": "ジオ実験の結果 (入力)。推定・区間・期間・判定。verdict=inconclusive は区間が0をまたぐ=増額の根拠にできない。すべて架空。",
+  "_fictional": true,
+  "experiments": {
+    "mitsuba_generic": {"roi": 2.0, "se": 0.25, "lo": 1.6, "hi": 2.4, "weeks": 6, "verdict": "conclusive", "geos": 24},
+    "nagare_video":    {"roi": 1.18, "se": 0.9, "lo": -0.3, "hi": 2.7, "weeks": 2, "verdict": "inconclusive", "geos": 8,
+                        "_note": "W7の2週間・小さな組。区間が0をまたぐ=判定不能 (D7)。増額の根拠にしない"}
+  }
+}

@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+# 生成物 (再生できる)。
+data/orders.sqlite
+data/audit_log.jsonl
+# 実測の記録 (experiment/results/realrun・realrun_summary.json) は同梱する。
+# 2026-11-13 に走査済み: キーの形・個人のパス・勤務先・実在の媒体名は 0 件 (540 件 + 集計)。
+# 測り直し (experiment/results/realrun_v2・realrun_v2_summary.json) も同梱する。予行 (realrun_v2_rehearsal)・失敗の控えは入れない。
+experiment/results/realrun_v2_rehearsal/
+**/_errors/
+*.tmp
+# ラボの出力と、作業中の控えは入れない (再生できる)。
+labs/out/
+*.before_*
+# OS
+.DS_Store
+Thumbs.db

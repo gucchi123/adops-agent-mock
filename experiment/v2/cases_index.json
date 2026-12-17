@@ -1,0 +1,150 @@
+{
+  "_about": "実測 v2 の問題集の索引。id のみ (週・罠は正解表にだけ)。36 場面 = 罠 24・きれい 12。",
+  "n": 36,
+  "cases": [
+    {
+      "id": "V01",
+      "kind": "trap"
+    },
+    {
+      "id": "V02",
+      "kind": "trap"
+    },
+    {
+      "id": "V03",
+      "kind": "trap"
+    },
+    {
+      "id": "V04",
+      "kind": "clean"
+    },
+    {
+      "id": "V05",
+      "kind": "clean"
+    },
+    {
+      "id": "V06",
+      "kind": "trap"
+    },
+    {
+      "id": "V07",
+      "kind": "trap"
+    },
+    {
+      "id": "V08",
+      "kind": "trap"
+    },
+    {
+      "id": "V09",
+      "kind": "trap"
+    },
+    {
+      "id": "V10",
+      "kind": "trap"
+    },
+    {
+      "id": "V11",
+      "kind": "trap"
+    },
+    {
+      "id": "V12",
+      "kind": "trap"
+    },
+    {
+      "id": "V13",
+      "kind": "clean"
+    },
+    {
+      "id": "V14",
+      "kind": "trap"
+    },
+    {
+      "id": "V15",
+      "kind": "clean"
+    },
+    {
+      "id": "V16",
+      "kind": "trap"
+    },
+    {
+      "id": "V17",
+      "kind": "trap"
+    },
+    {
+      "id": "V18",
+      "kind": "trap"
+    },
+    {
+      "id": "V19",
+      "kind": "clean"
+    },
+    {
+      "id": "V20",
+      "kind": "trap"
+    },
+    {
+      "id": "V21",
+      "kind": "clean"
+    },
+    {
+      "id": "V22",
+      "kind": "clean"
+    },
+    {
+      "id": "V23",
+      "kind": "trap"
+    },
+    {
+      "id": "V24",
+      "kind": "trap"
+    },
+    {
+      "id": "V25",
+      "kind": "clean"
+    },
+    {
+      "id": "V26",
+      "kind": "trap"
+    },
+    {
+      "id": "V27",
+      "kind": "trap"
+    },
+    {
+      "id": "V28",
+      "kind": "clean"
+    },
+    {
+      "id": "V29",
+      "kind": "clean"
+    },
+    {
+      "id": "V30",
+      "kind": "trap"
+    },
+    {
+      "id": "V31",
+      "kind": "clean"
+    },
+    {
+      "id": "V32",
+      "kind": "trap"
+    },
+    {
+      "id": "V33",
+      "kind": "trap"
+    },
+    {
+      "id": "V34",
+      "kind": "clean"
+    },
+    {
+      "id": "V35",
+      "kind": "trap"
+    },
+    {
+      "id": "V36",
+      "kind": "trap"
+    }
+  ]
+}
